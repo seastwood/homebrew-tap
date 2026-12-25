@@ -1,6 +1,6 @@
 cask "nokcandu" do
-  version "0.17.1"
-  sha256 "7fb8570e4e317108062a36c0e426c3eb1dc7de3706cf881c117e20c0860e3416"
+  version "0.17.2"
+  sha256 "00d2dd75f8f9b1268d5bf38538330f46aa15d9e90e0868fd83a74f7b0ec43bbf"
 
   url "https://github.com/seastwood/Nokcandu/releases/download/v#{version}/Nokcandu-#{version}.dmg"
   name "Nokcandu"
